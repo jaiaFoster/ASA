@@ -2,30 +2,30 @@
   "aoy": {
     "option": {
       "max": 34.0,
-      "mean": 9.0426,
-      "median": 6.0,
+      "mean": 8.8958,
+      "median": 5.5,
       "min": 0.0,
-      "n": 47
+      "n": 48
     },
     "stock": {
       "max": 1.0,
-      "mean": 0.5532,
+      "mean": 0.5625,
       "median": 1.0,
       "min": 0.0,
-      "n": 47
+      "n": 48
     },
     "total": {
       "max": 34.0,
-      "mean": 9.5957,
-      "median": 7.0,
+      "mean": 9.4583,
+      "median": 6.5,
       "min": 0.0,
-      "n": 47
+      "n": 48
     }
   },
-  "data_value_checksum": "66cf06b8715578c9d34acd5b9fcaddf2b5e85aa6c140865dd40624263f764833",
+  "data_value_checksum": "95011d87c0a149f7c93505382cc3215e1118c14573962af104caefe82d7b5060",
   "data_value_verdict": "evidence_insufficient",
   "forward_outcomes": {
-    "as_of_session": "2026-11-30",
+    "as_of_session": "2026-12-01",
     "by_strategy": {
       "forward_factor": {
         "distinct_exact_leg_sets": 1,
@@ -68,12 +68,12 @@
       "state": "pass"
     },
     {
-      "detail": "observed horizons in the latest readable ledgers, by source (never pooled): user_tracked=4, system_actionable=852",
+      "detail": "observed horizons in the latest readable ledgers, by source (never pooled): user_tracked=4, system_actionable=867",
       "gate": "forward_outcome_observed",
       "state": "pass"
     },
     {
-      "detail": "47 eligible session(s), required 5",
+      "detail": "48 eligible session(s), required 5",
       "gate": "aoy_measured",
       "state": "pass"
     },
@@ -124,8 +124,8 @@
         "BD-06"
       ],
       "observed_rows_partially_resolvable": {
-        "latest_session": 130,
-        "mean_per_session": 171.1277
+        "latest_session": 128,
+        "mean_per_session": 170.2292
       },
       "observed_rows_resolvable": {
         "latest_session": 0,
@@ -138,12 +138,12 @@
         "BD-07"
       ],
       "observed_rows_partially_resolvable": {
-        "latest_session": 9,
-        "mean_per_session": 8.617
+        "latest_session": 7,
+        "mean_per_session": 8.5833
       },
       "observed_rows_resolvable": {
-        "latest_session": 19,
-        "mean_per_session": 15.8511
+        "latest_session": 20,
+        "mean_per_session": 15.9375
       },
       "required_capability": "complete option expiration, contract, quote, Greek, and implied-volatility evidence"
     },
@@ -158,7 +158,7 @@
       },
       "observed_rows_resolvable": {
         "latest_session": 1,
-        "mean_per_session": 1.1702
+        "mean_per_session": 1.1667
       },
       "required_capability": "split-and-dividend-adjusted or authoritative total-return history"
     },
@@ -1158,10 +1158,31 @@
       "trade_card_completeness": 0.4,
       "trade_card_defects": 0,
       "unexplained_drop_count": 0
+    },
+    {
+      "aoy": 3,
+      "aoy_option": 2,
+      "aoy_stock": 1,
+      "constructible_rate_after_qualifying": 0.2857,
+      "evaluation_coverage": 1.0,
+      "median_actionable_evidence_age_at_close_seconds": 699.4,
+      "production_sha": "9fc2e7be87e3b73fb846714d894cabb4713c7a40",
+      "provider_limited_rate_by_capability": {
+        "earnings_calendar_v1": 0.0423,
+        "historical_bars_v1": 0.0003,
+        "option_chain_v1": 0.0066,
+        "real_time_quote_v1": 0.0023
+      },
+      "session_date": "2026-12-01",
+      "stock_proposal_defects": 0,
+      "strategy_evaluation_completion_rate": 0.2486,
+      "trade_card_completeness": 0.2857,
+      "trade_card_defects": 0,
+      "unexplained_drop_count": 0
     }
   ],
   "program": "ASA-OPTIONS-TO-OUTCOMES-2026Q4",
-  "report_checksum": "206e1fdd614f125176f3b5d8f9d7fcfd869fcd556de96c54ffd5eaf71ddc2983",
+  "report_checksum": "272578e04c2cb500aa97ea94cf135b025ac12e8e7350ff4a4f0906a41f62a7d4",
   "report_kind": "program_closure",
   "report_version": "1.0.0",
   "sprints": [
@@ -1192,32 +1213,32 @@
     }
   ],
   "system_forward_outcomes": {
-    "as_of_session": "2026-11-30",
+    "as_of_session": "2026-12-01",
     "by_strategy": {
       "earnings_calendar": {
-        "distinct_exact_leg_sets": 191,
-        "distinct_opportunities": 121,
-        "due_horizon_coverage": 0.9333,
+        "distinct_exact_leg_sets": 193,
+        "distinct_opportunities": 122,
+        "due_horizon_coverage": 0.9339,
         "meets_sample_guard": true,
-        "observed_with_modeled_pnl": 602,
+        "observed_with_modeled_pnl": 608,
         "status_counts": {
           "missed": 43,
-          "observed": 602,
-          "pending": 38
+          "observed": 608,
+          "pending": 40
         },
-        "tracked": 222,
-        "with_frozen_proposal": 222
+        "tracked": 224,
+        "with_frozen_proposal": 224
       },
       "forward_factor": {
         "distinct_exact_leg_sets": 43,
         "distinct_opportunities": 50,
-        "due_horizon_coverage": 0.9327,
+        "due_horizon_coverage": 0.9364,
         "meets_sample_guard": true,
-        "observed_with_modeled_pnl": 97,
+        "observed_with_modeled_pnl": 103,
         "status_counts": {
           "missed": 7,
-          "observed": 97,
-          "pending": 96
+          "observed": 103,
+          "pending": 90
         },
         "tracked": 50,
         "with_frozen_proposal": 50
@@ -1251,23 +1272,23 @@
         "with_frozen_proposal": 2
       },
       "spy_put_credit_spread": {
-        "distinct_exact_leg_sets": 45,
-        "distinct_opportunities": 45,
-        "due_horizon_coverage": 0.9862,
+        "distinct_exact_leg_sets": 46,
+        "distinct_opportunities": 46,
+        "due_horizon_coverage": 0.9865,
         "meets_sample_guard": true,
-        "observed_with_modeled_pnl": 143,
+        "observed_with_modeled_pnl": 146,
         "status_counts": {
           "missed": 2,
-          "observed": 143,
-          "pending": 35
+          "observed": 146,
+          "pending": 36
         },
-        "tracked": 45,
-        "with_frozen_proposal": 45
+        "tracked": 46,
+        "with_frozen_proposal": 46
       }
     },
     "ledger_status": "available",
     "sample_guard": 30,
-    "tracked_total": 321
+    "tracked_total": 324
   },
   "unmet_targets": [
     {
