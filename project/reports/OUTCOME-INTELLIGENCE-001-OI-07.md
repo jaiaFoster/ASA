@@ -2,9 +2,9 @@
 
 - **Verdict:** `evidence_insufficient`
   - insufficient: unclassified_reasons AMBIGUOUS_SELECTION,CAPACITY_DEFERRED_INCOMPLETE_COHORT,CBOE_PUT_REQUIRED_EVIDENCE_UNUSABLE,G_CBOE_SPX_REF_BEFORE_1100_UNKNOWN,G_GXZ_EA_DATE_KNOWN_UNKNOWN,G_GXZ_ENTRY_SESSION_UNKNOWN,G_GXZ_HOLD_TO_EXPIRY_DTE_FAIL,G_GXZ_HOLD_TO_EXPIRY_DTE_UNKNOWN,G_SCS_QUOTE_FILTERS_UNKNOWN,G_SCS_STRIKE_UNIQUE_UNKNOWN,resolved_legs_form_different_structure,strategy_gates_rejected,strategy_knowledge_construction_failed,unusable_phase_two_evidence
-- **Eligible sessions:** 54 (required 5)
+- **Eligible sessions:** 55 (required 5)
 - **Data-adequacy artifact:** `sha256:b4c5ba84c0b889de980191669dc668890e2e7fd6ea712d888322aa31f4c3d4c7`
-- **Report checksum:** `f822ffe0ac4dddae71ba36b9606cc529a4ca53432a9d3c7bca541384305cd828`
+- **Report checksum:** `0b151432416c71b86e074a406cd48025cfd71529e00dc0cda397738cb9654d2c`
 - **Procurement:** none; this report informs a later Founder decision only
 
 ## Sessions
@@ -65,100 +65,101 @@
 | 2026-12-07 | `5794937` | 2026-12-07T22:37:48.222250+00:00 | yes |
 | 2026-12-08 | `95e6b26` | 2026-12-08T22:37:45.520115+00:00 | yes |
 | 2026-12-09 | `f82b96d` | 2026-12-09T22:37:50.478613+00:00 | yes |
+| 2026-12-10 | `f5a74ad` | 2026-12-10T22:37:44.198306+00:00 | yes |
 
 ## Opportunity counts by strategy
 
 | Strategy | Asset | Sessions | Qualifying | Actionable | Actionable / session |
 |---|---|---|---|---|---|
-| B001 | stock | 54 | 33 | 33 | 0.6111 |
-| B002 | stock | 54 | 0 | 0 | 0.0 |
-| earnings_calendar | option | 54 | 482 | 372 | 6.8889 |
-| event_vol_gxz_preea_straddle_to_expiry | option | 48 | 0 | 0 | 0.0 |
-| forward_factor | option | 54 | 940 | 45 | 0.8333 |
-| index_buywrite_cboe_bxm | option | 49 | 0 | 0 | 0.0 |
-| index_putwrite_cboe_put | option | 52 | 0 | 0 | 0.0 |
-| index_putwrite_cboe_puty | option | 52 | 0 | 0 | 0.0 |
-| index_short_vol_scs_near_atm_straddle | option | 48 | 0 | 0 | 0.0 |
-| skew_momentum | option | 54 | 0 | 0 | 0.0 |
-| spy_put_credit_spread | option | 54 | 31 | 31 | 0.5741 |
-| xs_option_heston_straddle_momentum_lowcost | option | 38 | 0 | 0 | 0.0 |
-| xs_option_zhan_neg_lnprice_dn_call | option | 28 | 0 | 0 | 0.0 |
+| B001 | stock | 55 | 34 | 34 | 0.6182 |
+| B002 | stock | 55 | 0 | 0 | 0.0 |
+| earnings_calendar | option | 55 | 489 | 377 | 6.8545 |
+| event_vol_gxz_preea_straddle_to_expiry | option | 49 | 0 | 0 | 0.0 |
+| forward_factor | option | 55 | 942 | 45 | 0.8182 |
+| index_buywrite_cboe_bxm | option | 50 | 0 | 0 | 0.0 |
+| index_putwrite_cboe_put | option | 53 | 0 | 0 | 0.0 |
+| index_putwrite_cboe_puty | option | 53 | 0 | 0 | 0.0 |
+| index_short_vol_scs_near_atm_straddle | option | 49 | 0 | 0 | 0.0 |
+| skew_momentum | option | 55 | 0 | 0 | 0.0 |
+| spy_put_credit_spread | option | 55 | 32 | 32 | 0.5818 |
+| xs_option_heston_straddle_momentum_lowcost | option | 39 | 0 | 0 | 0.0 |
+| xs_option_zhan_neg_lnprice_dn_call | option | 29 | 0 | 0 | 0.0 |
 
 ## Lost opportunities by cause
 
 | Category | Rows |
 |---|---|
 | asa_internal | 31 |
-| market_structure_or_policy | 18438 |
-| provider_capability | 10103 |
-| strategy_semantics | 52488 |
-| unclassified | 57650 |
+| market_structure_or_policy | 18969 |
+| provider_capability | 10193 |
+| strategy_semantics | 53371 |
+| unclassified | 59164 |
 
 Provider-capability losses by capability:
 
-- `earnings_calendar_v1`: 8717
-- `historical_bars_v1`: 62
-- `option_chain_v1`: 877
-- `real_time_quote_v1`: 447
+- `earnings_calendar_v1`: 8779
+- `historical_bars_v1`: 63
+- `option_chain_v1`: 893
+- `real_time_quote_v1`: 458
 
 | Strategy | Reason | Rows | Sessions | Category | Capability | Paid data could resolve |
 |---|---|---|---|---|---|---|
 | B001 | `unusable_quote` | 21 | 21 | provider_capability | real_time_quote_v1 | partially |
-| B002 | `unusable_historical_bars` | 33 | 33 | provider_capability | historical_bars_v1 | yes |
+| B002 | `unusable_historical_bars` | 34 | 34 | provider_capability | historical_bars_v1 | yes |
 | B002 | `unusable_quote` | 21 | 21 | provider_capability | real_time_quote_v1 | partially |
-| earnings_calendar | `missing_earnings_date` | 7859 | 54 | provider_capability | earnings_calendar_v1 | partially |
-| earnings_calendar | `missing_implied_volatility` | 32 | 28 | provider_capability | option_chain_v1 | yes |
-| earnings_calendar | `no_compatible_contract` | 110 | 44 | market_structure_or_policy | — | no |
-| earnings_calendar | `no_valid_expiration_pair` | 12180 | 54 | market_structure_or_policy | — | no |
+| earnings_calendar | `missing_earnings_date` | 7919 | 55 | provider_capability | earnings_calendar_v1 | partially |
+| earnings_calendar | `missing_implied_volatility` | 33 | 29 | provider_capability | option_chain_v1 | yes |
+| earnings_calendar | `no_compatible_contract` | 112 | 45 | market_structure_or_policy | — | no |
+| earnings_calendar | `no_valid_expiration_pair` | 12538 | 55 | market_structure_or_policy | — | no |
 | earnings_calendar | `strategy_knowledge_construction_failed` | 1 | 1 | unclassified | — | no |
 | earnings_calendar | `subject_preparation_failed` | 6 | 6 | asa_internal | — | no |
 | earnings_calendar | `unusable_phase_two_evidence` | 76 | 20 | unclassified | — | no |
-| earnings_calendar | `verdict` | 6526 | 54 | strategy_semantics | — | no |
-| event_vol_gxz_preea_straddle_to_expiry | `G_GXZ_EA_DATE_KNOWN_UNKNOWN` | 7701 | 48 | unclassified | — | no |
-| event_vol_gxz_preea_straddle_to_expiry | `G_GXZ_ENTRY_SESSION_UNKNOWN` | 1628 | 48 | unclassified | — | no |
-| event_vol_gxz_preea_straddle_to_expiry | `G_GXZ_HOLD_TO_EXPIRY_DTE_FAIL` | 14728 | 48 | unclassified | — | no |
-| event_vol_gxz_preea_straddle_to_expiry | `G_GXZ_HOLD_TO_EXPIRY_DTE_UNKNOWN` | 81 | 48 | unclassified | — | no |
+| earnings_calendar | `verdict` | 6603 | 55 | strategy_semantics | — | no |
+| event_vol_gxz_preea_straddle_to_expiry | `G_GXZ_EA_DATE_KNOWN_UNKNOWN` | 7761 | 49 | unclassified | — | no |
+| event_vol_gxz_preea_straddle_to_expiry | `G_GXZ_ENTRY_SESSION_UNKNOWN` | 1640 | 49 | unclassified | — | no |
+| event_vol_gxz_preea_straddle_to_expiry | `G_GXZ_HOLD_TO_EXPIRY_DTE_FAIL` | 15158 | 49 | unclassified | — | no |
+| event_vol_gxz_preea_straddle_to_expiry | `G_GXZ_HOLD_TO_EXPIRY_DTE_UNKNOWN` | 82 | 49 | unclassified | — | no |
 | event_vol_gxz_preea_straddle_to_expiry | `subject_preparation_failed` | 6 | 6 | asa_internal | — | no |
-| forward_factor | `earnings_clearance` | 858 | 54 | provider_capability | earnings_calendar_v1 | partially |
-| forward_factor | `missing_implied_volatility` | 659 | 54 | provider_capability | option_chain_v1 | yes |
+| forward_factor | `earnings_clearance` | 860 | 55 | provider_capability | earnings_calendar_v1 | partially |
+| forward_factor | `missing_implied_volatility` | 666 | 55 | provider_capability | option_chain_v1 | yes |
 | forward_factor | `no_usable_expiration_pair` | 10 | 9 | market_structure_or_policy | — | no |
-| forward_factor | `no_valid_expiration_pair` | 5790 | 54 | market_structure_or_policy | — | no |
-| forward_factor | `non_positive_forward_variance` | 157 | 46 | market_structure_or_policy | — | no |
+| forward_factor | `no_valid_expiration_pair` | 5952 | 55 | market_structure_or_policy | — | no |
+| forward_factor | `non_positive_forward_variance` | 163 | 47 | market_structure_or_policy | — | no |
 | forward_factor | `resolved_legs_form_different_structure` | 37 | 8 | unclassified | — | no |
 | forward_factor | `subject_preparation_failed` | 6 | 6 | asa_internal | — | no |
 | forward_factor | `unusable_option_chain` | 13 | 12 | provider_capability | option_chain_v1 | partially |
-| forward_factor | `unusable_quote` | 148 | 54 | provider_capability | real_time_quote_v1 | partially |
-| forward_factor | `verdict` | 19439 | 54 | strategy_semantics | — | no |
+| forward_factor | `unusable_quote` | 152 | 55 | provider_capability | real_time_quote_v1 | partially |
+| forward_factor | `verdict` | 19761 | 55 | strategy_semantics | — | no |
 | index_buywrite_cboe_bxm | `G_CBOE_SPX_REF_BEFORE_1100_UNKNOWN` | 19 | 19 | unclassified | — | no |
-| index_buywrite_cboe_bxm | `strategy_gates_rejected` | 28 | 28 | unclassified | — | no |
+| index_buywrite_cboe_bxm | `strategy_gates_rejected` | 29 | 29 | unclassified | — | no |
 | index_buywrite_cboe_bxm | `subject_preparation_failed` | 2 | 2 | asa_internal | — | no |
 | index_putwrite_cboe_put | `CBOE_PUT_REQUIRED_EVIDENCE_UNUSABLE` | 1 | 1 | unclassified | — | no |
 | index_putwrite_cboe_put | `G_CBOE_SPX_REF_BEFORE_1100_UNKNOWN` | 21 | 21 | unclassified | — | no |
-| index_putwrite_cboe_put | `strategy_gates_rejected` | 28 | 28 | unclassified | — | no |
+| index_putwrite_cboe_put | `strategy_gates_rejected` | 29 | 29 | unclassified | — | no |
 | index_putwrite_cboe_put | `subject_preparation_failed` | 2 | 2 | asa_internal | — | no |
 | index_putwrite_cboe_puty | `CBOE_PUT_REQUIRED_EVIDENCE_UNUSABLE` | 1 | 1 | unclassified | — | no |
 | index_putwrite_cboe_puty | `G_CBOE_SPX_REF_BEFORE_1100_UNKNOWN` | 21 | 21 | unclassified | — | no |
-| index_putwrite_cboe_puty | `strategy_gates_rejected` | 28 | 28 | unclassified | — | no |
+| index_putwrite_cboe_puty | `strategy_gates_rejected` | 29 | 29 | unclassified | — | no |
 | index_putwrite_cboe_puty | `subject_preparation_failed` | 2 | 2 | asa_internal | — | no |
 | index_short_vol_scs_near_atm_straddle | `AMBIGUOUS_SELECTION` | 2 | 2 | unclassified | — | no |
 | index_short_vol_scs_near_atm_straddle | `G_SCS_QUOTE_FILTERS_UNKNOWN` | 2 | 2 | unclassified | — | no |
 | index_short_vol_scs_near_atm_straddle | `G_SCS_STRIKE_UNIQUE_UNKNOWN` | 17 | 17 | unclassified | — | no |
-| index_short_vol_scs_near_atm_straddle | `strategy_gates_rejected` | 26 | 26 | unclassified | — | no |
+| index_short_vol_scs_near_atm_straddle | `strategy_gates_rejected` | 27 | 27 | unclassified | — | no |
 | index_short_vol_scs_near_atm_straddle | `subject_preparation_failed` | 1 | 1 | asa_internal | — | no |
-| skew_momentum | `missing_implied_volatility` | 153 | 46 | provider_capability | option_chain_v1 | yes |
+| skew_momentum | `missing_implied_volatility` | 160 | 47 | provider_capability | option_chain_v1 | yes |
 | skew_momentum | `no_call_contracts_at_selected_expiration` | 20 | 16 | market_structure_or_policy | — | no |
-| skew_momentum | `no_future_expiration` | 170 | 54 | market_structure_or_policy | — | no |
-| skew_momentum | `strategy_knowledge_construction_failed` | 6 | 6 | unclassified | — | no |
+| skew_momentum | `no_future_expiration` | 173 | 55 | market_structure_or_policy | — | no |
+| skew_momentum | `strategy_knowledge_construction_failed` | 7 | 7 | unclassified | — | no |
 | skew_momentum | `subject_preparation_failed` | 6 | 6 | asa_internal | — | no |
 | skew_momentum | `unusable_historical_bars` | 29 | 5 | provider_capability | historical_bars_v1 | yes |
-| skew_momentum | `unusable_option_chain` | 19 | 18 | provider_capability | option_chain_v1 | partially |
-| skew_momentum | `unusable_quote` | 236 | 54 | provider_capability | real_time_quote_v1 | partially |
-| skew_momentum | `verdict` | 26523 | 54 | strategy_semantics | — | no |
+| skew_momentum | `unusable_option_chain` | 20 | 19 | provider_capability | option_chain_v1 | partially |
+| skew_momentum | `unusable_quote` | 243 | 55 | provider_capability | real_time_quote_v1 | partially |
+| skew_momentum | `verdict` | 27007 | 55 | strategy_semantics | — | no |
 | spy_put_credit_spread | `ambiguous_expiration_tie` | 1 | 1 | market_structure_or_policy | — | no |
 | spy_put_credit_spread | `unusable_option_chain` | 1 | 1 | provider_capability | option_chain_v1 | partially |
 | spy_put_credit_spread | `unusable_quote` | 21 | 21 | provider_capability | real_time_quote_v1 | partially |
-| xs_option_heston_straddle_momentum_lowcost | `CAPACITY_DEFERRED_INCOMPLETE_COHORT` | 19114 | 38 | unclassified | — | no |
-| xs_option_zhan_neg_lnprice_dn_call | `CAPACITY_DEFERRED_INCOMPLETE_COHORT` | 14084 | 28 | unclassified | — | no |
+| xs_option_heston_straddle_momentum_lowcost | `CAPACITY_DEFERRED_INCOMPLETE_COHORT` | 19617 | 39 | unclassified | — | no |
+| xs_option_zhan_neg_lnprice_dn_call | `CAPACITY_DEFERRED_INCOMPLETE_COHORT` | 14587 | 29 | unclassified | — | no |
 
 ## Forward-outcome sample sizes: user-tracked
 
@@ -175,11 +176,11 @@ Ledger: `available`
 
 | Strategy | Subjects | Distinct opportunities | Distinct leg sets | Horizon statuses | Observed with modeled P&L | Due coverage | Meets guard |
 |---|---|---|---|---|---|---|---|
-| earnings_calendar | 248 | 127 | 208 | {"missed": 43, "observed": 646, "pending": 88} | 646 | 0.9376 | yes |
-| forward_factor | 54 | 54 | 47 | {"missed": 7, "observed": 142, "pending": 67} | 142 | 0.953 | yes |
+| earnings_calendar | 255 | 129 | 215 | {"missed": 43, "observed": 656, "pending": 99} | 656 | 0.9385 | yes |
+| forward_factor | 54 | 54 | 47 | {"missed": 7, "observed": 147, "pending": 62} | 147 | 0.9545 | yes |
 | index_putwrite_cboe_put | 2 | 1 | 2 | {"missed": 1, "observed": 6, "pending": 1} | 6 | 0.8571 | no |
 | index_putwrite_cboe_puty | 2 | 1 | 2 | {"missed": 1, "observed": 6, "pending": 1} | 6 | 0.8571 | no |
-| spy_put_credit_spread | 52 | 52 | 52 | {"missed": 2, "observed": 168, "pending": 38} | 168 | 0.9882 | yes |
+| spy_put_credit_spread | 53 | 53 | 53 | {"missed": 2, "observed": 171, "pending": 39} | 171 | 0.9884 | yes |
 
 ## Decisions blocked by missing data
 
@@ -228,7 +229,7 @@ Ledger: `available`
 - Blocked by: Provider earnings coverage. Some events are genuinely unannounced, and no source can resolve those.
 - Unlock: A confirmed earnings calendar with announcement status
 - Paid data could resolve: **partially**
-- Latest-session observed rows: 69 {"missing_earnings_date": 66, "earnings_clearance": 3}
+- Latest-session observed rows: 62 {"missing_earnings_date": 60, "earnings_clearance": 2}
 - Evidence: `project/reports/DATA-RELIABILITY-001-REL-05.md`, `project/reports/OPTIONS-TRUTH-001-OT-06.md`
 
 ### BD-07: Evaluate option strategies on symbols whose chain lacks IV, Greeks, or a usable quote
@@ -236,7 +237,7 @@ Ledger: `available`
 - Blocked by: Provider option-evidence coverage and entitlement
 - Unlock: Complete option expiration, contract, quote, Greek, and IV evidence
 - Paid data could resolve: **yes**
-- Latest-session observed rows: 23 {"missing_implied_volatility": 12, "missing_actual_delta": 0, "unusable_quote": 11, "unusable_option_chain": 0}
+- Latest-session observed rows: 27 {"missing_implied_volatility": 15, "missing_actual_delta": 0, "unusable_quote": 11, "unusable_option_chain": 1}
 - Evidence: `project/reports/DATA-RELIABILITY-001-REL-05.md`, `project/reports/OPTIONS-TRUTH-001-OT-06.md`
 
 ### BD-08: Run TGSM / S001 research on qualified long history
@@ -254,22 +255,22 @@ Ledger: `available`
 - Strategies affected: earnings_calendar, forward_factor_execution_readiness
 - Would better data solve it: only provider-confirmed coverage/entitlement cases; genuinely unannounced events remain unknown
 - Observed rows a source could resolve: {"latest_session": 0, "mean_per_session": 0.0}
-- Observed rows only partially resolvable: {"latest_session": 69, "mean_per_session": 161.4259}
+- Observed rows only partially resolvable: {"latest_session": 62, "mean_per_session": 159.6182}
 - Blocked decisions: BD-06
 
 ### complete option expiration, contract, quote, Greek, and implied-volatility evidence
 
 - Strategies affected: forward_factor, skew_momentum, earnings_calendar
 - Would better data solve it: provider coverage gaps yes; declared expiration policy ineligibility no
-- Observed rows a source could resolve: {"latest_session": 12, "mean_per_session": 15.6296}
-- Observed rows only partially resolvable: {"latest_session": 11, "mean_per_session": 8.8889}
+- Observed rows a source could resolve: {"latest_session": 15, "mean_per_session": 15.6182}
+- Observed rows only partially resolvable: {"latest_session": 12, "mean_per_session": 8.9455}
 - Blocked decisions: BD-07
 
 ### split-and-dividend-adjusted or authoritative total-return history
 
 - Strategies affected: B002, S001, TGSM-RESEARCH-001
 - Would better data solve it: yes, if semantics, depth, timestamps, and redistribution treatment are explicit
-- Observed rows a source could resolve: {"latest_session": 1, "mean_per_session": 1.1481}
+- Observed rows a source could resolve: {"latest_session": 1, "mean_per_session": 1.1455}
 - Observed rows only partially resolvable: {"latest_session": 0, "mean_per_session": 0.0}
 - Blocked decisions: BD-02, BD-08
 
