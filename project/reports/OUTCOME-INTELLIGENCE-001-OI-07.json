@@ -94,10 +94,10 @@
       ],
       "id": "BD-06",
       "latest_session_observed_counts": {
-        "earnings_clearance": 2,
-        "missing_earnings_date": 60
+        "earnings_clearance": 1,
+        "missing_earnings_date": 44
       },
-      "latest_session_observed_total": 62,
+      "latest_session_observed_total": 45,
       "observed_reason_codes": [
         "missing_earnings_date",
         "earnings_clearance"
@@ -118,11 +118,11 @@
       "id": "BD-07",
       "latest_session_observed_counts": {
         "missing_actual_delta": 0,
-        "missing_implied_volatility": 15,
-        "unusable_option_chain": 1,
+        "missing_implied_volatility": 18,
+        "unusable_option_chain": 0,
         "unusable_quote": 11
       },
-      "latest_session_observed_total": 27,
+      "latest_session_observed_total": 29,
       "observed_reason_codes": [
         "missing_implied_volatility",
         "missing_actual_delta",
@@ -239,16 +239,16 @@
     ],
     "category_totals": {
       "asa_internal": 31,
-      "market_structure_or_policy": 18969,
-      "provider_capability": 10193,
-      "strategy_semantics": 53371,
-      "unclassified": 59164
+      "market_structure_or_policy": 19510,
+      "provider_capability": 10268,
+      "strategy_semantics": 54264,
+      "unclassified": 60677
     },
     "provider_capability_totals": {
-      "earnings_calendar_v1": 8779,
-      "historical_bars_v1": 63,
-      "option_chain_v1": 893,
-      "real_time_quote_v1": 458
+      "earnings_calendar_v1": 8824,
+      "historical_bars_v1": 64,
+      "option_chain_v1": 911,
+      "real_time_quote_v1": 469
     },
     "reasons": [
       {
@@ -264,11 +264,11 @@
       {
         "capability": "historical_bars_v1",
         "category": "provider_capability",
-        "count": 34,
+        "count": 35,
         "gap": "split-and-dividend-adjusted or authoritative total-return history",
         "paid_data_could_resolve": "yes",
         "reason": "unusable_historical_bars",
-        "sessions": 34,
+        "sessions": 35,
         "strategy": "B002"
       },
       {
@@ -284,21 +284,21 @@
       {
         "capability": "earnings_calendar_v1",
         "category": "provider_capability",
-        "count": 7919,
+        "count": 7963,
         "gap": "confirmed earnings calendar with announcement status and effective timestamps",
         "paid_data_could_resolve": "partially",
         "reason": "missing_earnings_date",
-        "sessions": 55,
+        "sessions": 56,
         "strategy": "earnings_calendar"
       },
       {
         "capability": "option_chain_v1",
         "category": "provider_capability",
-        "count": 33,
+        "count": 34,
         "gap": "complete option expiration, contract, quote, Greek, and implied-volatility evidence",
         "paid_data_could_resolve": "yes",
         "reason": "missing_implied_volatility",
-        "sessions": 29,
+        "sessions": 30,
         "strategy": "earnings_calendar"
       },
       {
@@ -314,11 +314,11 @@
       {
         "capability": null,
         "category": "market_structure_or_policy",
-        "count": 12538,
+        "count": 12912,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "no_valid_expiration_pair",
-        "sessions": 55,
+        "sessions": 56,
         "strategy": "earnings_calendar"
       },
       {
@@ -354,51 +354,51 @@
       {
         "capability": null,
         "category": "strategy_semantics",
-        "count": 6603,
+        "count": 6686,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "verdict",
-        "sessions": 55,
+        "sessions": 56,
         "strategy": "earnings_calendar"
       },
       {
         "capability": null,
         "category": "unclassified",
-        "count": 7761,
+        "count": 7805,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "G_GXZ_EA_DATE_KNOWN_UNKNOWN",
-        "sessions": 49,
+        "sessions": 50,
         "strategy": "event_vol_gxz_preea_straddle_to_expiry"
       },
       {
         "capability": null,
         "category": "unclassified",
-        "count": 1640,
+        "count": 1650,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "G_GXZ_ENTRY_SESSION_UNKNOWN",
-        "sessions": 49,
+        "sessions": 50,
         "strategy": "event_vol_gxz_preea_straddle_to_expiry"
       },
       {
         "capability": null,
         "category": "unclassified",
-        "count": 15158,
+        "count": 15606,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "G_GXZ_HOLD_TO_EXPIRY_DTE_FAIL",
-        "sessions": 49,
+        "sessions": 50,
         "strategy": "event_vol_gxz_preea_straddle_to_expiry"
       },
       {
         "capability": null,
         "category": "unclassified",
-        "count": 82,
+        "count": 83,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "G_GXZ_HOLD_TO_EXPIRY_DTE_UNKNOWN",
-        "sessions": 49,
+        "sessions": 50,
         "strategy": "event_vol_gxz_preea_straddle_to_expiry"
       },
       {
@@ -414,21 +414,21 @@
       {
         "capability": "earnings_calendar_v1",
         "category": "provider_capability",
-        "count": 860,
+        "count": 861,
         "gap": "confirmed earnings calendar with announcement status and effective timestamps",
         "paid_data_could_resolve": "partially",
         "reason": "earnings_clearance",
-        "sessions": 55,
+        "sessions": 56,
         "strategy": "forward_factor"
       },
       {
         "capability": "option_chain_v1",
         "category": "provider_capability",
-        "count": 666,
+        "count": 673,
         "gap": "complete option expiration, contract, quote, Greek, and implied-volatility evidence",
         "paid_data_could_resolve": "yes",
         "reason": "missing_implied_volatility",
-        "sessions": 55,
+        "sessions": 56,
         "strategy": "forward_factor"
       },
       {
@@ -444,21 +444,21 @@
       {
         "capability": null,
         "category": "market_structure_or_policy",
-        "count": 5952,
+        "count": 6114,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "no_valid_expiration_pair",
-        "sessions": 55,
+        "sessions": 56,
         "strategy": "forward_factor"
       },
       {
         "capability": null,
         "category": "market_structure_or_policy",
-        "count": 163,
+        "count": 165,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "non_positive_forward_variance",
-        "sessions": 47,
+        "sessions": 48,
         "strategy": "forward_factor"
       },
       {
@@ -494,21 +494,21 @@
       {
         "capability": "real_time_quote_v1",
         "category": "provider_capability",
-        "count": 152,
+        "count": 156,
         "gap": "complete option expiration, contract, quote, Greek, and implied-volatility evidence",
         "paid_data_could_resolve": "partially",
         "reason": "unusable_quote",
-        "sessions": 55,
+        "sessions": 56,
         "strategy": "forward_factor"
       },
       {
         "capability": null,
         "category": "strategy_semantics",
-        "count": 19761,
+        "count": 20088,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "verdict",
-        "sessions": 55,
+        "sessions": 56,
         "strategy": "forward_factor"
       },
       {
@@ -524,11 +524,11 @@
       {
         "capability": null,
         "category": "unclassified",
-        "count": 29,
+        "count": 30,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "strategy_gates_rejected",
-        "sessions": 29,
+        "sessions": 30,
         "strategy": "index_buywrite_cboe_bxm"
       },
       {
@@ -564,11 +564,11 @@
       {
         "capability": null,
         "category": "unclassified",
-        "count": 29,
+        "count": 30,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "strategy_gates_rejected",
-        "sessions": 29,
+        "sessions": 30,
         "strategy": "index_putwrite_cboe_put"
       },
       {
@@ -604,11 +604,11 @@
       {
         "capability": null,
         "category": "unclassified",
-        "count": 29,
+        "count": 30,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "strategy_gates_rejected",
-        "sessions": 29,
+        "sessions": 30,
         "strategy": "index_putwrite_cboe_puty"
       },
       {
@@ -654,11 +654,11 @@
       {
         "capability": null,
         "category": "unclassified",
-        "count": 27,
+        "count": 28,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "strategy_gates_rejected",
-        "sessions": 27,
+        "sessions": 28,
         "strategy": "index_short_vol_scs_near_atm_straddle"
       },
       {
@@ -674,11 +674,11 @@
       {
         "capability": "option_chain_v1",
         "category": "provider_capability",
-        "count": 160,
+        "count": 170,
         "gap": "complete option expiration, contract, quote, Greek, and implied-volatility evidence",
         "paid_data_could_resolve": "yes",
         "reason": "missing_implied_volatility",
-        "sessions": 47,
+        "sessions": 48,
         "strategy": "skew_momentum"
       },
       {
@@ -694,11 +694,11 @@
       {
         "capability": null,
         "category": "market_structure_or_policy",
-        "count": 173,
+        "count": 176,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "no_future_expiration",
-        "sessions": 55,
+        "sessions": 56,
         "strategy": "skew_momentum"
       },
       {
@@ -744,21 +744,21 @@
       {
         "capability": "real_time_quote_v1",
         "category": "provider_capability",
-        "count": 243,
+        "count": 250,
         "gap": "complete option expiration, contract, quote, Greek, and implied-volatility evidence",
         "paid_data_could_resolve": "partially",
         "reason": "unusable_quote",
-        "sessions": 55,
+        "sessions": 56,
         "strategy": "skew_momentum"
       },
       {
         "capability": null,
         "category": "strategy_semantics",
-        "count": 27007,
+        "count": 27490,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "verdict",
-        "sessions": 55,
+        "sessions": 56,
         "strategy": "skew_momentum"
       },
       {
@@ -794,21 +794,21 @@
       {
         "capability": null,
         "category": "unclassified",
-        "count": 19617,
+        "count": 20120,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "CAPACITY_DEFERRED_INCOMPLETE_COHORT",
-        "sessions": 39,
+        "sessions": 40,
         "strategy": "xs_option_heston_straddle_momentum_lowcost"
       },
       {
         "capability": null,
         "category": "unclassified",
-        "count": 14587,
+        "count": 15090,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "CAPACITY_DEFERRED_INCOMPLETE_COHORT",
-        "sessions": 29,
+        "sessions": 30,
         "strategy": "xs_option_zhan_neg_lnprice_dn_call"
       }
     ],
@@ -836,41 +836,41 @@
       {
         "capability": null,
         "category": "unclassified",
-        "count": 7761,
+        "count": 7805,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "G_GXZ_EA_DATE_KNOWN_UNKNOWN",
-        "sessions": 49,
+        "sessions": 50,
         "strategy": "event_vol_gxz_preea_straddle_to_expiry"
       },
       {
         "capability": null,
         "category": "unclassified",
-        "count": 1640,
+        "count": 1650,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "G_GXZ_ENTRY_SESSION_UNKNOWN",
-        "sessions": 49,
+        "sessions": 50,
         "strategy": "event_vol_gxz_preea_straddle_to_expiry"
       },
       {
         "capability": null,
         "category": "unclassified",
-        "count": 15158,
+        "count": 15606,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "G_GXZ_HOLD_TO_EXPIRY_DTE_FAIL",
-        "sessions": 49,
+        "sessions": 50,
         "strategy": "event_vol_gxz_preea_straddle_to_expiry"
       },
       {
         "capability": null,
         "category": "unclassified",
-        "count": 82,
+        "count": 83,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "G_GXZ_HOLD_TO_EXPIRY_DTE_UNKNOWN",
-        "sessions": 49,
+        "sessions": 50,
         "strategy": "event_vol_gxz_preea_straddle_to_expiry"
       },
       {
@@ -896,11 +896,11 @@
       {
         "capability": null,
         "category": "unclassified",
-        "count": 29,
+        "count": 30,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "strategy_gates_rejected",
-        "sessions": 29,
+        "sessions": 30,
         "strategy": "index_buywrite_cboe_bxm"
       },
       {
@@ -926,11 +926,11 @@
       {
         "capability": null,
         "category": "unclassified",
-        "count": 29,
+        "count": 30,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "strategy_gates_rejected",
-        "sessions": 29,
+        "sessions": 30,
         "strategy": "index_putwrite_cboe_put"
       },
       {
@@ -956,11 +956,11 @@
       {
         "capability": null,
         "category": "unclassified",
-        "count": 29,
+        "count": 30,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "strategy_gates_rejected",
-        "sessions": 29,
+        "sessions": 30,
         "strategy": "index_putwrite_cboe_puty"
       },
       {
@@ -996,11 +996,11 @@
       {
         "capability": null,
         "category": "unclassified",
-        "count": 27,
+        "count": 28,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "strategy_gates_rejected",
-        "sessions": 27,
+        "sessions": 28,
         "strategy": "index_short_vol_scs_near_atm_straddle"
       },
       {
@@ -1016,28 +1016,28 @@
       {
         "capability": null,
         "category": "unclassified",
-        "count": 19617,
+        "count": 20120,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "CAPACITY_DEFERRED_INCOMPLETE_COHORT",
-        "sessions": 39,
+        "sessions": 40,
         "strategy": "xs_option_heston_straddle_momentum_lowcost"
       },
       {
         "capability": null,
         "category": "unclassified",
-        "count": 14587,
+        "count": 15090,
         "gap": null,
         "paid_data_could_resolve": "no",
         "reason": "CAPACITY_DEFERRED_INCOMPLETE_COHORT",
-        "sessions": 29,
+        "sessions": 30,
         "strategy": "xs_option_zhan_neg_lnprice_dn_call"
       }
     ]
   },
-  "eligible_session_count": 55,
+  "eligible_session_count": 56,
   "forward_outcomes": {
-    "as_of_session": "2026-12-10",
+    "as_of_session": "2026-12-11",
     "by_strategy": {
       "forward_factor": {
         "distinct_exact_leg_sets": 1,
@@ -1075,95 +1075,95 @@
   "opportunity_counts": {
     "by_strategy": {
       "B001": {
-        "actionable_mean_per_session": 0.6182,
-        "actionable_total": 34,
+        "actionable_mean_per_session": 0.625,
+        "actionable_total": 35,
         "asset_class": "stock",
-        "qualifying_total": 34,
-        "sessions_observed": 55
+        "qualifying_total": 35,
+        "sessions_observed": 56
       },
       "B002": {
         "actionable_mean_per_session": 0.0,
         "actionable_total": 0,
         "asset_class": "stock",
         "qualifying_total": 0,
-        "sessions_observed": 55
+        "sessions_observed": 56
       },
       "earnings_calendar": {
-        "actionable_mean_per_session": 6.8545,
-        "actionable_total": 377,
+        "actionable_mean_per_session": 6.75,
+        "actionable_total": 378,
         "asset_class": "option",
-        "qualifying_total": 489,
-        "sessions_observed": 55
+        "qualifying_total": 490,
+        "sessions_observed": 56
       },
       "event_vol_gxz_preea_straddle_to_expiry": {
         "actionable_mean_per_session": 0.0,
         "actionable_total": 0,
         "asset_class": "option",
         "qualifying_total": 0,
-        "sessions_observed": 49
+        "sessions_observed": 50
       },
       "forward_factor": {
-        "actionable_mean_per_session": 0.8182,
+        "actionable_mean_per_session": 0.8036,
         "actionable_total": 45,
         "asset_class": "option",
-        "qualifying_total": 942,
-        "sessions_observed": 55
+        "qualifying_total": 943,
+        "sessions_observed": 56
       },
       "index_buywrite_cboe_bxm": {
         "actionable_mean_per_session": 0.0,
         "actionable_total": 0,
         "asset_class": "option",
         "qualifying_total": 0,
-        "sessions_observed": 50
+        "sessions_observed": 51
       },
       "index_putwrite_cboe_put": {
         "actionable_mean_per_session": 0.0,
         "actionable_total": 0,
         "asset_class": "option",
         "qualifying_total": 0,
-        "sessions_observed": 53
+        "sessions_observed": 54
       },
       "index_putwrite_cboe_puty": {
         "actionable_mean_per_session": 0.0,
         "actionable_total": 0,
         "asset_class": "option",
         "qualifying_total": 0,
-        "sessions_observed": 53
+        "sessions_observed": 54
       },
       "index_short_vol_scs_near_atm_straddle": {
         "actionable_mean_per_session": 0.0,
         "actionable_total": 0,
         "asset_class": "option",
         "qualifying_total": 0,
-        "sessions_observed": 49
+        "sessions_observed": 50
       },
       "skew_momentum": {
         "actionable_mean_per_session": 0.0,
         "actionable_total": 0,
         "asset_class": "option",
         "qualifying_total": 0,
-        "sessions_observed": 55
+        "sessions_observed": 56
       },
       "spy_put_credit_spread": {
-        "actionable_mean_per_session": 0.5818,
-        "actionable_total": 32,
+        "actionable_mean_per_session": 0.5893,
+        "actionable_total": 33,
         "asset_class": "option",
-        "qualifying_total": 32,
-        "sessions_observed": 55
+        "qualifying_total": 33,
+        "sessions_observed": 56
       },
       "xs_option_heston_straddle_momentum_lowcost": {
         "actionable_mean_per_session": 0.0,
         "actionable_total": 0,
         "asset_class": "option",
         "qualifying_total": 0,
-        "sessions_observed": 39
+        "sessions_observed": 40
       },
       "xs_option_zhan_neg_lnprice_dn_call": {
         "actionable_mean_per_session": 0.0,
         "actionable_total": 0,
         "asset_class": "option",
         "qualifying_total": 0,
-        "sessions_observed": 29
+        "sessions_observed": 30
       }
     },
     "per_session": {
@@ -5188,6 +5188,86 @@
           "asset_class": "option",
           "qualifying": 0
         }
+      },
+      "2026-12-11": {
+        "B001": {
+          "actionable": 1,
+          "active": 1,
+          "asset_class": "stock",
+          "qualifying": 1
+        },
+        "B002": {
+          "actionable": 0,
+          "active": 1,
+          "asset_class": "stock",
+          "qualifying": 0
+        },
+        "earnings_calendar": {
+          "actionable": 1,
+          "active": 503,
+          "asset_class": "option",
+          "qualifying": 1
+        },
+        "event_vol_gxz_preea_straddle_to_expiry": {
+          "actionable": 0,
+          "active": 503,
+          "asset_class": "option",
+          "qualifying": 0
+        },
+        "forward_factor": {
+          "actionable": 0,
+          "active": 503,
+          "asset_class": "option",
+          "qualifying": 1
+        },
+        "index_buywrite_cboe_bxm": {
+          "actionable": 0,
+          "active": 1,
+          "asset_class": "option",
+          "qualifying": 0
+        },
+        "index_putwrite_cboe_put": {
+          "actionable": 0,
+          "active": 1,
+          "asset_class": "option",
+          "qualifying": 0
+        },
+        "index_putwrite_cboe_puty": {
+          "actionable": 0,
+          "active": 1,
+          "asset_class": "option",
+          "qualifying": 0
+        },
+        "index_short_vol_scs_near_atm_straddle": {
+          "actionable": 0,
+          "active": 1,
+          "asset_class": "option",
+          "qualifying": 0
+        },
+        "skew_momentum": {
+          "actionable": 0,
+          "active": 503,
+          "asset_class": "option",
+          "qualifying": 0
+        },
+        "spy_put_credit_spread": {
+          "actionable": 1,
+          "active": 1,
+          "asset_class": "option",
+          "qualifying": 1
+        },
+        "xs_option_heston_straddle_momentum_lowcost": {
+          "actionable": 0,
+          "active": 503,
+          "asset_class": "option",
+          "qualifying": 0
+        },
+        "xs_option_zhan_neg_lnprice_dn_call": {
+          "actionable": 0,
+          "active": 503,
+          "asset_class": "option",
+          "qualifying": 0
+        }
       }
     }
   },
@@ -5198,8 +5278,8 @@
       ],
       "cause": "genuinely unknown or unannounced events after bounded acquisition",
       "observed_rows_partially_resolvable": {
-        "latest_session": 62,
-        "mean_per_session": 159.6182
+        "latest_session": 45,
+        "mean_per_session": 157.5714
       },
       "observed_rows_resolvable": {
         "latest_session": 0,
@@ -5219,12 +5299,12 @@
       ],
       "cause": "provider coverage/entitlement for the external subset; declared expiration policy and temporal absence for the much larger legitimate subset",
       "observed_rows_partially_resolvable": {
-        "latest_session": 12,
-        "mean_per_session": 8.9455
+        "latest_session": 11,
+        "mean_per_session": 8.9821
       },
       "observed_rows_resolvable": {
-        "latest_session": 15,
-        "mean_per_session": 15.6182
+        "latest_session": 18,
+        "mean_per_session": 15.6607
       },
       "remaining_missingness": "18 current active provider entitlement/coverage gaps; option-policy and temporal absence remain separately typed",
       "required_capability": "complete option expiration, contract, quote, Greek, and implied-volatility evidence",
@@ -5247,7 +5327,7 @@
       },
       "observed_rows_resolvable": {
         "latest_session": 1,
-        "mean_per_session": 1.1455
+        "mean_per_session": 1.1429
       },
       "remaining_missingness": "no qualified sealed long-history corpus; Alpha Vantage adjusted-history entitlement remains unresolved",
       "required_capability": "split-and-dividend-adjusted or authoritative total-return history",
@@ -5302,7 +5382,7 @@
   ],
   "procurement": "none; this report informs a later Founder decision only",
   "registry_version": "1.0.0",
-  "report_checksum": "0b151432416c71b86e074a406cd48025cfd71529e00dc0cda397738cb9654d2c",
+  "report_checksum": "3bb3288b2f2623c3838c025ac709fcb8d889e846389528fb0ece59e4a37c0d93",
   "report_kind": "oi07_data_value_report",
   "report_version": "1.0.0",
   "sessions": [
@@ -5690,35 +5770,42 @@
       "ineligible_reason": null,
       "production_sha": "f5a74ad2264eed160829969db0b8e16ab271c7fd",
       "session_date": "2026-12-10"
+    },
+    {
+      "captured_at": "2026-12-11T22:37:59.380286+00:00",
+      "eligible": true,
+      "ineligible_reason": null,
+      "production_sha": "885ba7cc61c0e0019852571227da827de8650c90",
+      "session_date": "2026-12-11"
     }
   ],
   "system_forward_outcomes": {
-    "as_of_session": "2026-12-10",
+    "as_of_session": "2026-12-11",
     "by_strategy": {
       "earnings_calendar": {
-        "distinct_exact_leg_sets": 215,
-        "distinct_opportunities": 129,
-        "due_horizon_coverage": 0.9385,
+        "distinct_exact_leg_sets": 220,
+        "distinct_opportunities": 132,
+        "due_horizon_coverage": 0.94,
         "meets_sample_guard": true,
-        "observed_with_modeled_pnl": 656,
+        "observed_with_modeled_pnl": 674,
         "status_counts": {
           "missed": 43,
-          "observed": 656,
-          "pending": 99
+          "observed": 674,
+          "pending": 102
         },
-        "tracked": 255,
-        "with_frozen_proposal": 255
+        "tracked": 262,
+        "with_frozen_proposal": 262
       },
       "forward_factor": {
         "distinct_exact_leg_sets": 47,
         "distinct_opportunities": 54,
-        "due_horizon_coverage": 0.9545,
+        "due_horizon_coverage": 0.9557,
         "meets_sample_guard": true,
-        "observed_with_modeled_pnl": 147,
+        "observed_with_modeled_pnl": 151,
         "status_counts": {
           "missed": 7,
-          "observed": 147,
-          "pending": 62
+          "observed": 151,
+          "pending": 58
         },
         "tracked": 54,
         "with_frozen_proposal": 54
@@ -5752,23 +5839,23 @@
         "with_frozen_proposal": 2
       },
       "spy_put_credit_spread": {
-        "distinct_exact_leg_sets": 53,
-        "distinct_opportunities": 53,
-        "due_horizon_coverage": 0.9884,
+        "distinct_exact_leg_sets": 54,
+        "distinct_opportunities": 54,
+        "due_horizon_coverage": 0.989,
         "meets_sample_guard": true,
-        "observed_with_modeled_pnl": 171,
+        "observed_with_modeled_pnl": 179,
         "status_counts": {
           "missed": 2,
-          "observed": 171,
-          "pending": 39
+          "observed": 179,
+          "pending": 35
         },
-        "tracked": 53,
-        "with_frozen_proposal": 53
+        "tracked": 54,
+        "with_frozen_proposal": 54
       }
     },
     "ledger_status": "available",
     "sample_guard": 30,
-    "tracked_total": 366
+    "tracked_total": 374
   },
   "verdict": "evidence_insufficient"
 }
