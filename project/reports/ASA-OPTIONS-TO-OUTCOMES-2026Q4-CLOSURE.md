@@ -1,8 +1,8 @@
 # ASA-OPTIONS-TO-OUTCOMES-2026Q4 — Program Closure Report
 
 - **Verdict:** `observation_pending`
-- **Report checksum:** `2d33f1251bd2dd1568793d8e52d53889a2dd29a9adf3939eb67f626ed90f5593`
-- **OI-07 data-value verdict:** `evidence_insufficient` (`a692739dcd05`)
+- **Report checksum:** `bb15faf66145cad569ff7a16eb7d6693ab8d26caca639677e502b9ff5e6623da`
+- **OI-07 data-value verdict:** `evidence_insufficient` (`53bbab07f601`)
 
 ## Evidence gates
 
@@ -10,8 +10,8 @@
 |---|---|---|
 | prior_sprints_closed | **pass** | all closed |
 | forward_ledger_deployed | **pass** | latest eligible capture ledger_status=available |
-| forward_outcome_observed | **pass** | observed horizons in the latest readable ledgers, by source (never pooled): user_tracked=4, system_actionable=1136 |
-| aoy_measured | **pass** | 61 eligible session(s), required 5 |
+| forward_outcome_observed | **pass** | observed horizons in the latest readable ledgers, by source (never pooled): user_tracked=4, system_actionable=1153 |
+| aoy_measured | **pass** | 62 eligible session(s), required 5 |
 | zero_unexplained_drops | **pass** | 0 unexplained drop(s) across eligible sessions |
 | presentation_defect_free | **pass** | 0 trade-card/stock-proposal defect(s) across eligible sessions |
 | oi07_data_value_complete | **pending** | OI-07 verdict=evidence_insufficient |
@@ -35,14 +35,14 @@
 
 AOY is the count of complete, currently actionable proposals per eligible session, measured without lowering any gate.
 
-- AOY total: {"n": 61, "mean": 8.4754, "median": 6.0, "min": 0.0, "max": 34.0}
-- AOY options: {"n": 61, "mean": 7.8197, "median": 5.0, "min": 0.0, "max": 34.0}
-- AOY stocks: {"n": 61, "mean": 0.6557, "median": 1.0, "min": 0.0, "max": 1.0}
+- AOY total: {"n": 62, "mean": 8.371, "median": 5.5, "min": 0.0, "max": 34.0}
+- AOY options: {"n": 62, "mean": 7.7097, "median": 4.5, "min": 0.0, "max": 34.0}
+- AOY stocks: {"n": 62, "mean": 0.6613, "median": 1.0, "min": 0.0, "max": 1.0}
 - Evaluation coverage (mean): 1.0
-- Strategy evaluation completion rate (mean): 0.4122
-- Constructible rate after qualifying signals (mean): 0.3737
-- Trade-card completeness (mean): 0.3721
-- Median actionable evidence age at session close, seconds (mean of sessions): 2886.8712
+- Strategy evaluation completion rate (mean): 0.4107
+- Constructible rate after qualifying signals (mean): 0.3838
+- Trade-card completeness (mean): 0.3822
+- Median actionable evidence age at session close, seconds (mean of sessions): 2844.5467
 - Unexplained drops (total): 0
 
 | Session | SHA | AOY | Options | Stocks | Coverage | Completion | Constructible | Provider-limited |
@@ -108,24 +108,25 @@ AOY is the count of complete, currently actionable proposals per eligible sessio
 | 2026-12-16 | `0675fd8` | 6 | 5 | 1 | 1.0 | 0.286 | 0.625 | {"earnings_calendar_v1": 0.0132, "historical_bars_v1": 0.0003, "option_chain_v1": 0.0056, "real_time_quote_v1": 0.0033} |
 | 2026-12-17 | `d171081` | 2 | 1 | 1 | 1.0 | 0.314 | 0.25 | {"earnings_calendar_v1": 0.0132, "historical_bars_v1": 0.0003, "option_chain_v1": 0.006, "real_time_quote_v1": 0.0033} |
 | 2026-12-18 | `f33c9dd` | 2 | 1 | 1 | 1.0 | 0.3157 | 0.5 | {"earnings_calendar_v1": 0.0132, "historical_bars_v1": 0.0003, "option_chain_v1": 0.0056, "real_time_quote_v1": 0.0033} |
+| 2026-12-21 | `f219764` | 2 | 1 | 1 | 1.0 | 0.3164 | 1.0 | {"earnings_calendar_v1": 0.0129, "historical_bars_v1": 0.0003, "option_chain_v1": 0.0053, "real_time_quote_v1": 0.0033} |
 
 ## Forward-outcome corpus
 
 - **System-actionable (ND-01)**, ledger `available`
-  - earnings_calendar: 284 subject(s); horizons {"missed": 44, "observed": 754, "pending": 88}; n=754 with modeled P&L
+  - earnings_calendar: 284 subject(s); horizons {"missed": 44, "observed": 766, "pending": 76}; n=766 with modeled P&L
   - forward_factor: 54 subject(s); horizons {"missed": 9, "observed": 171, "pending": 36}; n=170 with modeled P&L
-  - index_putwrite_cboe_put: 3 subject(s); horizons {"missed": 2, "observed": 6, "pending": 4}; n=6 with modeled P&L
-  - index_putwrite_cboe_puty: 3 subject(s); horizons {"missed": 2, "observed": 6, "pending": 4}; n=6 with modeled P&L
-  - spy_put_credit_spread: 59 subject(s); horizons {"missed": 2, "observed": 199, "pending": 35}; n=199 with modeled P&L
+  - index_putwrite_cboe_put: 3 subject(s); horizons {"missed": 2, "observed": 7, "pending": 3}; n=7 with modeled P&L
+  - index_putwrite_cboe_puty: 3 subject(s); horizons {"missed": 2, "observed": 7, "pending": 3}; n=7 with modeled P&L
+  - spy_put_credit_spread: 60 subject(s); horizons {"missed": 2, "observed": 202, "pending": 36}; n=202 with modeled P&L
 - **User-tracked**, ledger `available`
   - forward_factor: 1 subject(s); horizons {"missed": 3}; n=0 with modeled P&L
   - spy_put_credit_spread: 1 subject(s); horizons {"observed": 4}; n=4 with modeled P&L
 
 ## Remaining quantified data/provider blockers
 
-- confirmed earnings calendar with announcement status and effective timestamps: resolvable rows {"latest_session": 0, "mean_per_session": 0.0}; partially {"latest_session": 40, "mean_per_session": 148.0656}; blocks BD-06
-- complete option expiration, contract, quote, Greek, and implied-volatility evidence: resolvable rows {"latest_session": 14, "mean_per_session": 15.6721}; partially {"latest_session": 13, "mean_per_session": 9.1803}; blocks BD-07
-- split-and-dividend-adjusted or authoritative total-return history: resolvable rows {"latest_session": 1, "mean_per_session": 1.1311}; partially {"latest_session": 0, "mean_per_session": 0.0}; blocks BD-02, BD-08
+- confirmed earnings calendar with announcement status and effective timestamps: resolvable rows {"latest_session": 0, "mean_per_session": 0.0}; partially {"latest_session": 39, "mean_per_session": 146.3065}; blocks BD-06
+- complete option expiration, contract, quote, Greek, and implied-volatility evidence: resolvable rows {"latest_session": 14, "mean_per_session": 15.6452}; partially {"latest_session": 12, "mean_per_session": 9.2258}; blocks BD-07
+- split-and-dividend-adjusted or authoritative total-return history: resolvable rows {"latest_session": 1, "mean_per_session": 1.129}; partially {"latest_session": 0, "mean_per_session": 0.0}; blocks BD-02, BD-08
 - canonical three-month Treasury total-return history: resolvable rows {"latest_session": 0, "mean_per_session": 0.0}; partially {"latest_session": 0, "mean_per_session": 0.0}; blocks BD-08
 - authoritative point-in-time sector membership and historical exchange calendar: resolvable rows {"latest_session": 0, "mean_per_session": 0.0}; partially {"latest_session": 0, "mean_per_session": 0.0}; blocks BD-08
 
